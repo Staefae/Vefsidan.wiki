@@ -1,2 +1,3 @@
 [Home](https://github.com/Staefae/Vefsidan/wiki)
-[Verkefni 2](https://github.com/Staefae/Vefsidan/wiki/Verkefni-2)
+1. [Verkefni 1]()
+2. [Verkefni 2](https://github.com/Staefae/Vefsidan/wiki/Verkefni-2)
