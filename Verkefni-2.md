@@ -10,7 +10,7 @@ ___
 
 ## materialize.css/js
 Við völdum að nota meterialize því það inniheldur allt og meira af því sem við þurfum fyrir útlitið,
-það inniheldur cards og icons og meira.
+það inniheldur cards og icons og meira. Og það er líka einfalt og þægilegt til að læra á
 
 
 ## Git vinufljæði
