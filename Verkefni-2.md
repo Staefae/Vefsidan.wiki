@@ -16,5 +16,12 @@ Við völdum að nota materialize því það inniheldur allt og meira af því 
 ## Git vinnuflæði
 Við erum að nota git bash útaf því það er þægilegast og einfaldast
 
-#Skipulag
+# Skipulag
+## CSS
+Tumi er að sjá um CSS partinn, hann hefur verið að læra á Materialize, sem er snilldar CSS library sem við ætlum að nota til að gera vefsíðuna flottari
+## Data
+Data er mjög lítið, þar sem við geymum bara dæmin og flokkum þau eftir hvað það eru, gögnin breytast ekkert eftir notendum
+## JavaScript / HTML
+Við ætlum báðir að sjá um JavaScript og HTML, enda er það eiginlega sjálf vefsíðan
+
 
