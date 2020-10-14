@@ -14,4 +14,5 @@ Við völdum að nota meterialize því það inniheldur allt og meira af því 
 
 
 ## Git vinufljæði
-Við erum að nota git bash útaf því það er þægilegast og einfaldast
+Við erum að nota git bash útaf því það er þægilegast og einfaldast og við notum branching til að minka vandamál.
+Svo er skitpingin [hér](https://github.com/Staefae/Vefsidan/projects/1) um hver gerir hvað.
