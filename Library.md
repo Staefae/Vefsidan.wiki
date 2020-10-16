@@ -38,6 +38,7 @@ ___
 Við völdum að nota materialize því það inniheldur allt og meira af því sem við þurfum fyrir útlitið,
 það inniheldur cards og icons og meira. Og það er líka einfalt og þægilegt til að læra á.Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://materializecss.com/)
 
+### basic example
 ```html
 <div class="card">
   <div class="card-image waves-effect waves-block waves-light">
@@ -60,8 +61,8 @@ ___
 ## Mathjs
 Mathjs er gott library til að hjálpa með reikninga og upsettningu þeirra það eru alskonar missmunandi rikningar í því og einfald að rikan eitthvað sem byrjar á "f(x) = " og líka setja eitthverja tölur í staðin fyrir eitthvern staf. Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://mathjs.org/docs/index.html)
 
+### basic example
 ```javascript
-// basic of Mathjs
 // functions and constants
 console.log('functions and constants')
 print(math.round(math.e, 3)) // 2.718
