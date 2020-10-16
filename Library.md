@@ -3,11 +3,57 @@ ___
 ## Vue.js
 Pælingin er að gera vefsíðuna single-page, auðvitað er hægt að gera það í plain javascript en til að einfalda single-page pælinguna þá getur Vue.js einfaldað pælinguna verulega, vegna þess að vue.js getur switch'að síðum sem eru gerð í javascript án þess að reload'a (routing). Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://vuejs.org/v2/guide/)
 
+# basic example
+```html
+<div id="example">
+  <p>Original message: "{{ message }}"</p>
+  <p>Computed reversed message: "{{ reversedMessage }}"</p>
+</div>
+```
+
+```js
+var vm = new Vue({
+  el: '#example',
+  data: {
+    message: 'Hello'
+  },
+  computed: {
+    // a computed getter
+    reversedMessage: function () {
+      // `this` points to the vm instance
+      return this.message.split('').reverse().join('')
+    }
+  }
+})
+```
+### Result:
+```
+Original message: "Hello"
+Computed reversed message: "olleh"
+```
+
 ___
 
 ## materialize.css/js
 Við völdum að nota materialize því það inniheldur allt og meira af því sem við þurfum fyrir útlitið,
 það inniheldur cards og icons og meira. Og það er líka einfalt og þægilegt til að læra á.Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://materializecss.com/)
+
+```html
+<div class="card">
+  <div class="card-image waves-effect waves-block waves-light">
+    <img class="activator" src="images/office.jpg">
+  </div>
+  <div class="card-content">
+    <span class="card-title activator grey-text text-darken-4">Card Title<i class="material-icons right">more_vert</i></span>
+    <p><a href="#">This is a link</a></p>
+  </div>
+  <div class="card-reveal">
+    <span class="card-title grey-text text-darken-4">Card Title<i class="material-icons right">close</i></span>
+    <p>Here is some more information about this product that is only revealed once clicked on.</p>
+  </div>
+</div>
+```
+![card](https://media.discordapp.net/attachments/626442010060128257/766664995672948746/unknown.png)
 
 ___
 
