@@ -3,7 +3,7 @@ ___
 ## Vue.js
 Pælingin er að gera vefsíðuna single-page, auðvitað er hægt að gera það í plain javascript en til að einfalda single-page pælinguna þá getur Vue.js einfaldað pælinguna verulega, vegna þess að vue.js getur switch'að síðum sem eru gerð í javascript án þess að reload'a (routing). Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://vuejs.org/v2/guide/)
 
-# basic example
+### basic example
 ```html
 <div id="example">
   <p>Original message: "{{ message }}"</p>
