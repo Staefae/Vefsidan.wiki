@@ -1,20 +1,21 @@
 # Librarys
 ___
 ## Vue.js
-Pælingin er að gera vefsíðuna single-page, auðvitað er hægt að gera það í plain javascript en til að einfalda single-page pælinguna þá getur Vue.js einfaldað pælinguna verulega, vegna þess að vue.js getur switch'að síðum sem eru gerð í javascript án þess að reload'a (routing)
+Pælingin er að gera vefsíðuna single-page, auðvitað er hægt að gera það í plain javascript en til að einfalda single-page pælinguna þá getur Vue.js einfaldað pælinguna verulega, vegna þess að vue.js getur switch'að síðum sem eru gerð í javascript án þess að reload'a (routing). Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://vuejs.org/v2/guide/)
 
 ___
 
 ## materialize.css/js
 Við völdum að nota materialize því það inniheldur allt og meira af því sem við þurfum fyrir útlitið,
-það inniheldur cards og icons og meira. Og það er líka einfalt og þægilegt til að læra á.
+það inniheldur cards og icons og meira. Og það er líka einfalt og þægilegt til að læra á.Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://materializecss.com/)
 
 ___
 
 ## Mathjs
-Mathjs er gott library til að hjálpa með reikninga og upsettningu þeirra það eru alskonar missmunandi rikningar í því og einfald að rikan eitthvað sem byrjar á "f(x) = " og líka setja eitthverja tölur í staðin fyrir eitthvern staf.
+Mathjs er gott library til að hjálpa með reikninga og upsettningu þeirra það eru alskonar missmunandi rikningar í því og einfald að rikan eitthvað sem byrjar á "f(x) = " og líka setja eitthverja tölur í staðin fyrir eitthvern staf. Ef þú hefur áhuga á að skoða þetta bettur þá er þetta linkurinn [hér](https://mathjs.org/docs/index.html)
 
 ```javascript
+// basic of Mathjs
 // functions and constants
 console.log('functions and constants')
 print(math.round(math.e, 3)) // 2.718
